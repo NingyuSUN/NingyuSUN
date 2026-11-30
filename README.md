@@ -19,8 +19,10 @@
   <a href="https://github.com/NingyuSUN?tab=repositories"><img
      src="https://img.shields.io/github/followers/NingyuSUN?style=flat-square&label=follow&color=197A56"
      alt="Follow Ningyu Sun on GitHub"></a>
+  <a href="mailto:woshiwosunny@gmail.com"><img
+     src="https://img.shields.io/badge/email-woshiwosunny%40gmail.com-03522D?style=flat-square"
+     alt="Email Ningyu Sun"></a>
 </p>
-<!-- LinkedIn and e-mail badges belong here once the public addresses are confirmed. -->
 
 <p align="center">
   <a href="https://ningyusun.github.io/evidport/"><b>Try the live workbench</b></a> ·
