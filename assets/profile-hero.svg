@@ -1,42 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="285" viewBox="0 0 1200 285" role="img" aria-labelledby="ph-title ph-desc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="ph-title ph-desc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
   <title id="ph-title">Ningyu Sun: verifiable AI4Science systems and leak-free biological ML</title>
   <desc id="ph-desc">Profile banner. Left rail: Ningyu Sun, AI4Science and Computational Biology, with three focus areas: verifiable BioAI, clinical genomics and reproducible ML. Right: the headline Verifiable AI4Science systems and leak-free biological ML, above four key figures: 151 GitHub stars on the flagship validator; 0 percent of flawed AI claims admitted; 1,301 controlled evaluations; 7 computational biology projects.</desc>
   <defs>
-    <clipPath id="ph-clip"><rect x="1" y="1" width="1198" height="283" rx="12"/></clipPath>
+    <clipPath id="ph-clip"><rect x="1" y="1" width="958" height="318" rx="12"/></clipPath>
   </defs>
 
-  <!-- Frame and left rail -->
-  <rect x="1" y="1" width="1198" height="283" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g clip-path="url(#ph-clip)">
-    <rect x="0" y="0" width="300" height="285" fill="#03522D"/>
-  </g>
-  <rect x="1" y="1" width="1198" height="283" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+  <!-- Frame and rail -->
+  <rect x="1" y="1" width="958" height="318" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect width="255" height="320" fill="#03522D" clip-path="url(#ph-clip)"/>
+  <rect x="1" y="1" width="958" height="318" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
 
-  <!-- Rail: name, field, three focus tags, profile link -->
-  <text x="32" y="62" font-size="32" font-weight="700" fill="#FFFFFF">Ningyu Sun</text>
-  <text x="32" y="86" font-size="13" fill="#D7FDEA">AI4Science &amp; Computational Biology</text>
-  <line x1="32" y1="108" x2="268" y2="108" stroke="#29BA74" stroke-width="1"/>
-  <text x="32" y="130.2" font-size="14.5" font-weight="600" fill="#FFFFFF">Verifiable BioAI</text>
-  <line x1="32" y1="142" x2="268" y2="142" stroke="#29BA74" stroke-width="1"/>
-  <text x="32" y="164.2" font-size="14.5" font-weight="600" fill="#FFFFFF">Clinical Genomics</text>
-  <line x1="32" y1="176" x2="268" y2="176" stroke="#29BA74" stroke-width="1"/>
-  <text x="32" y="198.2" font-size="14.5" font-weight="600" fill="#FFFFFF">Reproducible ML</text>
-  <line x1="32" y1="210" x2="268" y2="210" stroke="#29BA74" stroke-width="1"/>
-  <text x="32" y="251" font-size="12" font-weight="600" letter-spacing="0.3" fill="#A8F0B8">github.com/NingyuSUN</text>
+  <!-- Profile and focus areas -->
+  <text x="26" y="56" font-size="30" font-weight="700" fill="#FFFFFF">Ningyu Sun</text>
+  <text x="26" y="84" font-size="16" fill="#FFFFFF">AI4Science &amp;</text>
+  <text x="26" y="105" font-size="16" fill="#FFFFFF">Computational Biology</text>
+  <line x1="26" y1="129" x2="229" y2="129" stroke="#29BA74" stroke-width="1"/>
+  <text x="26" y="154" font-size="16" font-weight="600" fill="#FFFFFF">Verifiable BioAI</text>
+  <line x1="26" y1="167" x2="229" y2="167" stroke="#29BA74" stroke-width="1"/>
+  <text x="26" y="192" font-size="16" font-weight="600" fill="#FFFFFF">Clinical Genomics</text>
+  <line x1="26" y1="205" x2="229" y2="205" stroke="#29BA74" stroke-width="1"/>
+  <text x="26" y="230" font-size="16" font-weight="600" fill="#FFFFFF">Reproducible ML</text>
+  <line x1="26" y1="243" x2="229" y2="243" stroke="#29BA74" stroke-width="1"/>
+  <text x="26" y="289" font-size="14" font-weight="600" letter-spacing="0.3" fill="#A8F0B8">github.com/NingyuSUN</text>
 
-  <!-- Canvas: one headline over one hairline -->
-  <text x="336" y="62" font-size="24" font-weight="700" fill="#03522D">Verifiable AI4Science systems &amp; leak-free biological ML.</text>
-  <line x1="336" y1="88" x2="1164" y2="88" stroke="#03522D" stroke-width="1"/>
+  <!-- Headline -->
+  <text x="285" y="58" font-size="28" font-weight="700" fill="#03522D">Verifiable AI4Science systems</text>
+  <text x="285" y="94" font-size="28" font-weight="700" fill="#03522D">&amp; leak-free biological ML.</text>
+  <line x1="285" y1="121" x2="930" y2="121" stroke="#03522D" stroke-width="1"/>
 
-  <!-- Four single-line KPIs; the hero metric sits in the soft-mint spotlight -->
-  <rect x="518" y="132" width="242" height="108" rx="8" fill="#D7FDEA"/>
-  <text x="336" y="185" font-size="40" font-weight="700" textLength="68" lengthAdjust="spacingAndGlyphs" fill="#197A56">151</text>
-  <text x="336" y="213" font-size="15" fill="#212427">Flagship validator</text>
-  <polygon points="423,158.5 425.96,166.42 434.41,166.79 427.79,172.06 430.05,180.21 423,175.54 415.95,180.21 418.21,172.06 411.59,166.79 420.04,166.42" fill="#29BA74"/>
-  <text x="544" y="185" font-size="40" font-weight="700" fill="#03522D">0%</text>
-  <text x="544" y="213" font-size="15" fill="#212427">Flawed AI claims admitted</text>
-  <text x="817" y="185" font-size="40" font-weight="700" fill="#197A56">1,301</text>
-  <text x="817" y="213" font-size="15" fill="#212427">Controlled evaluations</text>
-  <text x="1032" y="185" font-size="40" font-weight="700" fill="#197A56">7</text>
-  <text x="1032" y="213" font-size="15" fill="#212427">CompBio projects</text>
+  <!-- Profile metrics -->
+  <rect x="439" y="151" width="176" height="137" rx="8" fill="#D7FDEA"/>
+  <text x="285" y="210" font-size="42" font-weight="700" fill="#197A56">151</text>
+  <text x="285" y="242" font-size="15" font-weight="600" fill="#212427">Flagship</text>
+  <text x="285" y="263" font-size="15" font-weight="600" fill="#212427">validator</text>
+  <polygon points="394,181 396.96,188.92 405.41,189.29 398.79,194.56 401.05,202.71 394,198.04 386.95,202.71 389.21,194.56 382.59,189.29 391.04,188.92" fill="#29BA74"/>
+  <text x="455" y="210" font-size="42" font-weight="700" fill="#03522D">0%</text>
+  <text x="455" y="242" font-size="15" font-weight="600" fill="#212427">Flawed AI claims</text>
+  <text x="455" y="263" font-size="15" font-weight="600" fill="#212427">admitted</text>
+  <text x="640" y="210" font-size="42" font-weight="700" fill="#197A56">1,301</text>
+  <text x="640" y="242" font-size="15" font-weight="600" fill="#212427">Controlled</text>
+  <text x="640" y="263" font-size="15" font-weight="600" fill="#212427">evaluations</text>
+  <text x="820" y="210" font-size="42" font-weight="700" fill="#197A56">7</text>
+  <text x="820" y="242" font-size="15" font-weight="600" fill="#212427">CompBio</text>
+  <text x="820" y="263" font-size="15" font-weight="600" fill="#212427">projects</text>
 </svg>
