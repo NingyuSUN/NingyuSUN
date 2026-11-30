@@ -1,42 +1,89 @@
-# Ningyu Sun
+<p align="center">
+  <img src="assets/profile-hero.svg" width="100%"
+       alt="Ningyu Sun, AI4Science and Computational Biology. Building verifiable AI4Science systems and leak-free biological ML benchmarks. 151 GitHub stars on bioai-evidence-validator; 0% of flawed AI-extracted claims admitted, where 198 of 714 claims were flawed; 1,301 controlled evaluations across 10 models from 3 vendors; 7 open computational biology projects.">
+</p>
 
-I build tools for checking AI-generated scientific work and run computational biology
-benchmarks that test what carries over to new genes, cohorts, compounds, or sites.
+<p align="center">
+  <a href="https://pypi.org/project/bioai-evidence-validator/"><img
+     src="https://img.shields.io/pypi/v/bioai-evidence-validator?style=flat-square&label=PyPI&color=197A56"
+     alt="bioai-evidence-validator on PyPI"></a>
+  <a href="https://github.com/NingyuSUN/bioai-evidence-validator"><img
+     src="https://img.shields.io/github/stars/NingyuSUN/bioai-evidence-validator?style=flat-square&label=validator%20stars&color=03522D"
+     alt="GitHub stars on bioai-evidence-validator"></a>
+  <a href="https://ningyusun.github.io/evidport/"><img
+     src="https://img.shields.io/badge/live%20demo-EvidPort%20Workbench-197A56?style=flat-square"
+     alt="Live demo: EvidPort Workbench"></a>
+  <a href="https://ningyusun.github.io/bioai-evidence-validator/leaderboard/"><img
+     src="https://img.shields.io/badge/leaderboard-BioCuration--Bench-03522D?style=flat-square"
+     alt="BioCuration-Bench leaderboard"></a>
+  <a href="https://github.com/NingyuSUN?tab=repositories"><img
+     src="https://img.shields.io/github/followers/NingyuSUN?style=flat-square&label=follow&color=197A56"
+     alt="Follow Ningyu Sun on GitHub"></a>
+</p>
+<!-- LinkedIn and e-mail badges belong here once the public addresses are confirmed. -->
 
-## Trustworthy AI4Science & Agent Verification Stack
+<p align="center">
+  <a href="https://ningyusun.github.io/evidport/"><b>Try the live workbench</b></a> ·
+  <a href="https://ningyusun.github.io/bioai-evidence-validator/leaderboard/"><b>See the leaderboard</b></a> ·
+  <a href="https://ningyusun.github.io/bioai-evidence-validator/"><b>Read the validator docs</b></a>
+</p>
 
-Three repositories form the stack. Each one carries its own benchmark or demo in-tree,
-so the code and the evidence for it are reviewed, tested and versioned together.
+I build tools that check AI-generated scientific work before anyone relies on it, and I run
+computational biology benchmarks that count only what carries over to new genes, donors,
+compounds or sites. Both follow one rule: a claim is traced to its evidence, or it is not admitted.
 
-| Repository | What it does | Built in |
+## Pillar 1 · Verifiable AI4Science Stack
+
+Three engines. Each ships with its own benchmark or demo, so the code and the evidence for it
+are tested and versioned together.
+
+| Engine | What it does | Measured |
 |---|---|---|
-| **[bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator)**<br/>★ 151 | Deterministic policy engine for AI-assisted biological curation. It checks each evidence record against pinned sources and admits it, holds it for review, or rejects it. The `BEV027` semantic support check asks whether a verified quotation supports the claim attached to it. A ClinGen-style gene–disease validity profile covers all seven classification tiers. | **BioCuration-Bench**: 90 synthetic cases in 3 tracks (quote provenance, semantic fidelity, curation policy) with a static leaderboard. The full stack scores Youden's J = 0.933.<br/><br/>**ACMG/AMP evidence-grounded clinical variant triage** in `examples/acmg_triage/`: on a 28-case synthetic benchmark, false Pathogenic / Likely Pathogenic calls on the adversarial cases fall from 6/6 to 0/6. Research use only. |
-| **[evidport](https://github.com/NingyuSUN/evidport)** | Traceable paper provenance for AI agents. Every quotation is tied to the original PDF, the exact page region and a recorded check. The sentence-scoped OCR hazard gate, with hybrid hazard-first and position-quoted modes, admits clean sentences automatically and holds those with a detected transcription hazard for an OCR tie-break, a position-based quotation or a person. | **Interactive Provenance Workbench and static demo** in `workbench/`: a page and bounding-box viewer beside an audit card with the transcription decision, the validator's findings and the `BEV027` verdict. The static demo replays recorded evaluations offline. |
-| **[research-orchestrator](https://github.com/NingyuSUN/research-orchestrator)** | Bounded multi-model orchestration for long research tasks. A lead splits the work, each part is routed to a model and effort level, and every result passes deterministic evidence checks and independent review before it is accepted. | **P3 multi-tier verification benchmark** in `benchmarks/p3_multitier/`: 1,301 evaluations across 10 models. Deterministic checks act as a `$0` notary (0/24 false blocks). A light reviewer behind them reaches J = +0.958. A `2/3` majority quorum keeps 24/24 recall with fewer false blocks than unanimity. |
+| **[bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator)**<br/>`151★`&nbsp;·&nbsp;[PyPI&nbsp;v0.9.0](https://pypi.org/project/bioai-evidence-validator/) | Deterministic policy engine for AI-assisted biological curation. Each record is admitted, held for review or rejected against pinned sources. | **0 of 198** flawed claims admitted, out of 714 that six models extracted from 40 papers.<br/>[BioCuration-Bench](https://ningyusun.github.io/bioai-evidence-validator/leaderboard/): J = 0.933 on 90 sealed synthetic items.<br/>[ACMG/AMP triage](https://github.com/NingyuSUN/bioai-evidence-validator/tree/main/examples/acmg_triage): false P/LP calls 6/6 → 0/6 on synthetic adversarial cases. |
+| **[evidport](https://github.com/NingyuSUN/evidport)**<br/>[Live&nbsp;Workbench&nbsp;demo](https://ningyusun.github.io/evidport/) | Paper provenance for AI agents. Every quotation is tied to the original PDF, its page region and a recorded check. | Hybrid OCR hazard gate admits **86.2%** of 4,549 sentences without a person, against 72.3% for blanket OCR.<br/>All four gate policies held **48/48** known or seeded defects. |
+| **[research-orchestrator](https://github.com/NingyuSUN/research-orchestrator)**<br/>P3&nbsp;benchmark&nbsp;in-tree | Bounded multi-model orchestration. A lead splits the work, routed models execute, and results pass deterministic checks and independent review. | **1,301 evaluations** across 10 models from 3 vendors.<br/>`$0` deterministic notary: 10/24 defects blocked, 0/24 false blocks.<br/>Light reviewer behind it: **J = +0.958**. On the budget panel a `2/3` quorum cut false blocks from 13 to 5 of 24 at 24/24 recall. |
 
-```mermaid
-flowchart LR
-    A["Research task"] --> B["research-orchestrator<br/>Route and execute"]
-    B --> C["Stage 4<br/>Deterministic evidence checks"]
-    P["evidport<br/>Pinned passages and OCR gate"] --> C
-    V["bioai-evidence-validator<br/>Policy rules and BEV027"] --> C
-    C --> D["Stage 5<br/>Model review and 2/3 quorum"]
-    D -->|"Targeted revision"| B
-    D --> E["Report and decision record"]
-    W["Provenance Workbench<br/>evidport · workbench/"] -. inspects .-> P
-    K["BioCuration-Bench and ACMG triage<br/>bioai-evidence-validator"] -. evaluates .-> V
-    F["P3 benchmark<br/>research-orchestrator · benchmarks/p3_multitier/"] -. evaluates .-> C
-    F -. evaluates .-> D
+```bash
+pip install bioai-evidence-validator   # the flagship, on PyPI
 ```
 
-## Leak-Free Computational Biology & ML Benchmarks
+<p align="center">
+  <img src="assets/ecosystem-loop.svg" width="100%"
+       alt="Six-stage closed loop: 1 Recall, 2 Split, 3 Work, 4 Evidence (the deterministic core), 5 Validate, 6 Record. Rework returns from Evidence and Validate to Work, and records feed the next Recall. BioAI Evidence Validator powers stage 4, EvidPort stages 1 and 4, Research Orchestrator stages 1 to 6. The Pillar 2 biology benchmarks follow the same rule: freeze the protocol, seal predictions, then score.">
+</p>
 
-| Project | Evaluation focus |
-|---|---|
-| [clinvar-hearingloss-ml](https://github.com/NingyuSUN/clinvar-hearingloss-ml) | Hearing-loss variant classification with gene-group holdouts and a prospective ClinVar snapshot. |
-| [endotarget-evidence](https://github.com/NingyuSUN/endotarget-evidence) | Endometriosis target prioritization using donor-level transcriptomics, host-tissue controls, and human genetics. |
-| [prmt5-sourcebench](https://github.com/NingyuSUN/prmt5-sourcebench) | Source-audited transfer across PRMT5 inhibitor series and cofactor states, with scaffold and source-family split controls. |
-| [drugperturb](https://github.com/NingyuSUN/drugperturb) | Transcriptional response prediction with held-out compounds, scaffolds, or cell lines and information-matched baselines. |
-| [celltype-transfer](https://github.com/NingyuSUN/celltype-transfer) | Cross-study uterine cell-type annotation comparing fine-tuned scGPT with logistic regression and PCA-based nearest neighbors. |
-| [adhd-mri-fmri](https://github.com/NingyuSUN/adhd-mri-fmri) | ADHD-200 imaging benchmarks with subject-level splits, held-out sites, and demographic and motion baselines. |
-| [dioscorea-tenuipes-genomics](https://github.com/NingyuSUN/dioscorea-tenuipes-genomics) | Genome assembly and annotation, population genomics, organelle validation, and nuclear–chloroplast comparison. |
+## Pillar 2 · Leak-Free Computational Biology Benchmarks
+
+Six benchmarks that hold out the unit that matters, plus one reproducible genome project.
+Each headline is quoted from that repository's README, where the protocol, intervals and limits are stated.
+
+| Project | Domain | Headline result |
+|---|---|---|
+| [clinvar-hearingloss-ml](https://github.com/NingyuSUN/clinvar-hearingloss-ml) | <code>Clinical&nbsp;genomics</code> | Holding out whole genes cuts ROC-AUC from 0.996 to 0.930. The locked model then scores **0.987** on 957 prospective ClinVar variants. |
+| [endotarget-evidence](https://github.com/NingyuSUN/endotarget-evidence) | <code>Target&nbsp;discovery</code> | **13/13** replicated naive lesion hits fail the matched host-peritoneum control. `RUNX1` alone passes all four pre-locked gates. |
+| [prmt5-sourcebench](https://github.com/NingyuSUN/prmt5-sourcebench) | <code>Drug&nbsp;discovery</code> | Chiral 2D + 3D pocket physics reaches **AP 0.655** (16/20 top hits) on 98 held-out 2024–25 compounds, against 0.449 prevalence. |
+| [drugperturb](https://github.com/NingyuSUN/drugperturb) | <code>Perturbation&nbsp;biology</code> | Six prespecified tests, six nulls: on unseen Tahoe-100M cell lines chemCPA only matches a plate-anchored mean (**+0.0010** [−0.0007, +0.0039]). |
+| [celltype-transfer](https://github.com/NingyuSUN/celltype-transfer) | <code>Single-cell&nbsp;models</code> | On an independent uterus study, fine-tuned scGPT scores macro-F1 **0.854**; kNN on PCA scores 0.870. |
+| [adhd-mri-fmri](https://github.com/NingyuSUN/adhd-mri-fmri) | <code>Neuroimaging&nbsp;ML</code> | On held-out sites, age + sex + motion reach ROC-AUC **0.686**; frozen BrainLM reaches 0.512 (409 subjects). |
+| [dioscorea-tenuipes-genomics](https://github.com/NingyuSUN/dioscorea-tenuipes-genomics) | <code>Plant&nbsp;genomics</code> | **403.8 Mb** assembly and 5.56 M SNPs across 14 individuals. Population structure holds under three alternative panels (r > 0.999). |
+
+- **Hold out what matters.** Splits are by gene, donor, scaffold, cell line or site, never by row.
+- **Freeze, seal, then score.** Where a test is confirmatory, the protocol is committed and predictions are sealed before held-out labels are read.
+- **Publish the nulls.** Six prespecified nulls in `drugperturb`, no scGPT gain in `celltype-transfer`, no imaging gain over confounds in `adhd-mri-fmri`.
+
+## Core Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-03522D?style=flat-square" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-03522D?style=flat-square" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Nextflow-197A56?style=flat-square" alt="Nextflow">
+  <img src="https://img.shields.io/badge/Snakemake-197A56?style=flat-square" alt="Snakemake">
+  <img src="https://img.shields.io/badge/LinkML-197A56?style=flat-square" alt="LinkML">
+  <img src="https://img.shields.io/badge/FastAPI-03522D?style=flat-square" alt="FastAPI">
+  <img src="https://img.shields.io/badge/React%20%2F%20TypeScript-03522D?style=flat-square" alt="React and TypeScript">
+  <img src="https://img.shields.io/badge/MCP-197A56?style=flat-square" alt="Model Context Protocol">
+</p>
+
+<p align="center">
+  <sub>Figures as of 30 Nov 2026 · <a href="https://github.com/NingyuSUN?tab=repositories">all repositories</a></sub>
+</p>
