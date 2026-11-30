@@ -1,66 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="ph-title ph-desc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
-  <title id="ph-title">Ningyu Sun: AI4Science and computational biology</title>
-  <desc id="ph-desc">Profile banner. Left rail: Ningyu Sun, AI4Science and Computational Biology, with three focus areas. Right: the headline Building verifiable AI4Science systems and leak-free biological ML benchmarks, and four key figures: 151 GitHub stars on bioai-evidence-validator; 0 percent of flawed AI-extracted claims admitted out of 714 claims, 198 of them flawed; 1,301 controlled evaluations across 10 models from 3 vendors; 7 open computational biology projects.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="285" viewBox="0 0 1200 285" role="img" aria-labelledby="ph-title ph-desc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
+  <title id="ph-title">Ningyu Sun: verifiable AI4Science systems and leak-free biological ML</title>
+  <desc id="ph-desc">Profile banner. Left rail: Ningyu Sun, AI4Science and Computational Biology, with three focus areas: verifiable BioAI, clinical genomics and reproducible ML. Right: the headline Verifiable AI4Science systems and leak-free biological ML, above four key figures: 151 GitHub stars on the flagship validator; 0 percent of flawed AI claims admitted; 1,301 controlled evaluations; 7 computational biology projects.</desc>
   <defs>
-    <clipPath id="ph-clip"><rect x="1" y="1" width="1198" height="338" rx="12"/></clipPath>
-    <linearGradient id="ph-rail" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.55" stop-color="#03522D"/>
-      <stop offset="1" stop-color="#0E3E1B"/>
-    </linearGradient>
+    <clipPath id="ph-clip"><rect x="1" y="1" width="1198" height="283" rx="12"/></clipPath>
   </defs>
 
   <!-- Frame and left rail -->
-  <rect x="1" y="1" width="1198" height="338" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="283" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
   <g clip-path="url(#ph-clip)">
-    <rect x="0" y="0" width="300" height="340" fill="url(#ph-rail)"/>
+    <rect x="0" y="0" width="300" height="285" fill="#03522D"/>
   </g>
-  <rect x="1" y="1" width="1198" height="338" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="283" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
 
-  <!-- Rail: identity, focus areas, tagline -->
-  <text x="32" y="40" font-size="11" font-weight="700" letter-spacing="1.4" fill="#A8F0B8">OPEN-SOURCE PORTFOLIO</text>
-  <text x="32" y="78" font-size="32" font-weight="700" fill="#FFFFFF">Ningyu Sun</text>
-  <text x="32" y="100" font-size="13" fill="#D7FDEA">AI4Science &amp; Computational Biology</text>
-  <line x1="32" y1="118" x2="268" y2="118" stroke="#29BA74" stroke-width="1"/>
-  <rect x="32" y="132" width="6" height="6" fill="#29BA74"/>
-  <text x="48" y="140.22" font-size="14.5" font-weight="600" fill="#FFFFFF">Verifiable BioAI Systems</text>
-  <line x1="32" y1="152" x2="268" y2="152" stroke="#29BA74" stroke-width="1"/>
-  <rect x="32" y="166" width="6" height="6" fill="#29BA74"/>
-  <text x="48" y="174.22" font-size="14.5" font-weight="600" fill="#FFFFFF">Clinical Genomics &amp; ML</text>
-  <line x1="32" y1="186" x2="268" y2="186" stroke="#29BA74" stroke-width="1"/>
-  <rect x="32" y="200" width="6" height="6" fill="#29BA74"/>
-  <text x="48" y="208.22" font-size="14.5" font-weight="600" fill="#FFFFFF">Reproducible Benchmarks</text>
-  <line x1="32" y1="220" x2="268" y2="220" stroke="#29BA74" stroke-width="1"/>
-  <text x="32" y="248" font-size="13.5" fill="#D7FDEA">Every claim traceable.</text>
-  <text x="32" y="266" font-size="13.5" fill="#D7FDEA">Every split leak-free.</text>
-  <text x="32" y="312" font-size="12" font-weight="600" letter-spacing="0.3" fill="#A8F0B8">github.com/NingyuSUN</text>
+  <!-- Rail: name, field, three focus tags, profile link -->
+  <text x="32" y="62" font-size="32" font-weight="700" fill="#FFFFFF">Ningyu Sun</text>
+  <text x="32" y="86" font-size="13" fill="#D7FDEA">AI4Science &amp; Computational Biology</text>
+  <line x1="32" y1="108" x2="268" y2="108" stroke="#29BA74" stroke-width="1"/>
+  <text x="32" y="130.2" font-size="14.5" font-weight="600" fill="#FFFFFF">Verifiable BioAI</text>
+  <line x1="32" y1="142" x2="268" y2="142" stroke="#29BA74" stroke-width="1"/>
+  <text x="32" y="164.2" font-size="14.5" font-weight="600" fill="#FFFFFF">Clinical Genomics</text>
+  <line x1="32" y1="176" x2="268" y2="176" stroke="#29BA74" stroke-width="1"/>
+  <text x="32" y="198.2" font-size="14.5" font-weight="600" fill="#FFFFFF">Reproducible ML</text>
+  <line x1="32" y1="210" x2="268" y2="210" stroke="#29BA74" stroke-width="1"/>
+  <text x="32" y="251" font-size="12" font-weight="600" letter-spacing="0.3" fill="#A8F0B8">github.com/NingyuSUN</text>
 
-  <!-- Editorial canvas: kicker, action headline, subtitle -->
-  <text x="336" y="40" font-size="11" font-weight="700" letter-spacing="1.4" fill="#7A8086">VERIFIABLE AI4SCIENCE / COMPUTATIONAL BIOLOGY</text>
-  <text x="336" y="76" font-size="26" font-weight="700" fill="#03522D">Building verifiable AI4Science systems</text>
-  <text x="336" y="106" font-size="26" font-weight="700" fill="#03522D">&amp; leak-free biological ML benchmarks.</text>
-  <text x="336" y="130" font-size="14.5" fill="#575757">Deterministic evidence gates, traceable paper provenance and multi-model review, measured in the open.</text>
-  <line x1="336" y1="148" x2="1164" y2="148" stroke="#03522D" stroke-width="1"/>
+  <!-- Canvas: one headline over one hairline -->
+  <text x="336" y="62" font-size="24" font-weight="700" fill="#03522D">Verifiable AI4Science systems &amp; leak-free biological ML.</text>
+  <line x1="336" y1="88" x2="1164" y2="88" stroke="#03522D" stroke-width="1"/>
 
-  <!-- KPI strip: four columns, hero metric in the soft-mint spotlight -->
-  <rect x="524" y="158" width="214" height="130" rx="8" fill="#D7FDEA" stroke="#A8F0B8" stroke-width="1"/>
-  <text x="336" y="208" font-size="38" font-weight="700" textLength="66" lengthAdjust="spacingAndGlyphs" fill="#197A56">151</text>
-  <text x="336" y="233" font-size="13.5" font-weight="600" fill="#212427">GitHub stars</text>
-  <text x="336" y="251" font-size="13" fill="#575757">bioai-evidence-validator</text>
-  <text x="336" y="268" font-size="13" fill="#575757">flagship · PyPI v0.9.0</text>
-  <text x="540" y="208" font-size="38" font-weight="700" fill="#03522D">0%</text>
-  <text x="540" y="233" font-size="13.5" font-weight="600" fill="#212427">flawed claims admitted</text>
-  <text x="540" y="251" font-size="13" fill="#575757">714 AI-extracted claims,</text>
-  <text x="540" y="268" font-size="13" fill="#575757">198 flawed, 0 admitted</text>
-  <text x="756" y="208" font-size="38" font-weight="700" fill="#197A56">1,301</text>
-  <text x="756" y="233" font-size="13.5" font-weight="600" fill="#212427">controlled evaluations</text>
-  <text x="756" y="251" font-size="13" fill="#575757">10 models · 3 vendors</text>
-  <text x="756" y="268" font-size="13" fill="#575757">P3 multi-tier benchmark</text>
-  <text x="958" y="208" font-size="38" font-weight="700" fill="#197A56">7</text>
-  <text x="958" y="233" font-size="13.5" font-weight="600" fill="#212427">open CompBio projects</text>
-  <text x="958" y="251" font-size="13" fill="#575757">6 leak-free benchmarks</text>
-  <text x="958" y="268" font-size="13" fill="#575757">+ 1 genome assembly</text>
-  <polygon points="418,183 420.84,190.59 428.94,190.95 422.59,195.99 424.76,203.8 418,199.33 411.24,203.8 413.41,195.99 407.06,190.95 415.16,190.59" fill="#29BA74"/>
-
-  <!-- Source footnote -->
-  <text x="336" y="312" font-size="11.5" fill="#7A8086">As of 30 Nov 2026. Sources: bioai-evidence-validator README, P3 benchmark report, repository READMEs.</text>
+  <!-- Four single-line KPIs; the hero metric sits in the soft-mint spotlight -->
+  <rect x="518" y="132" width="242" height="108" rx="8" fill="#D7FDEA"/>
+  <text x="336" y="185" font-size="40" font-weight="700" textLength="68" lengthAdjust="spacingAndGlyphs" fill="#197A56">151</text>
+  <text x="336" y="213" font-size="15" fill="#212427">Flagship validator</text>
+  <polygon points="423,158.5 425.96,166.42 434.41,166.79 427.79,172.06 430.05,180.21 423,175.54 415.95,180.21 418.21,172.06 411.59,166.79 420.04,166.42" fill="#29BA74"/>
+  <text x="544" y="185" font-size="40" font-weight="700" fill="#03522D">0%</text>
+  <text x="544" y="213" font-size="15" fill="#212427">Flawed AI claims admitted</text>
+  <text x="817" y="185" font-size="40" font-weight="700" fill="#197A56">1,301</text>
+  <text x="817" y="213" font-size="15" fill="#212427">Controlled evaluations</text>
+  <text x="1032" y="185" font-size="40" font-weight="700" fill="#197A56">7</text>
+  <text x="1032" y="213" font-size="15" fill="#212427">CompBio projects</text>
 </svg>

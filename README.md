@@ -1,6 +1,6 @@
 <p align="center">
   <img src="assets/profile-hero.svg" width="100%"
-       alt="Ningyu Sun, AI4Science and Computational Biology. Building verifiable AI4Science systems and leak-free biological ML benchmarks. 151 GitHub stars on bioai-evidence-validator; 0% of flawed AI-extracted claims admitted, where 198 of 714 claims were flawed; 1,301 controlled evaluations across 10 models from 3 vendors; 7 open computational biology projects.">
+       alt="Ningyu Sun, AI4Science and Computational Biology. Verifiable AI4Science systems and leak-free biological ML. 151 GitHub stars on the flagship validator; 0% of flawed AI claims admitted; 1,301 controlled evaluations; 7 computational biology projects.">
 </p>
 
 <p align="center">
@@ -51,7 +51,7 @@ pip install bioai-evidence-validator   # the flagship, on PyPI
 
 <p align="center">
   <img src="assets/ecosystem-loop.svg" width="100%"
-       alt="Six-stage closed loop: 1 Recall, 2 Split, 3 Work, 4 Evidence (the deterministic core), 5 Validate, 6 Record. Rework returns from Evidence and Validate to Work, and records feed the next Recall. BioAI Evidence Validator powers stage 4, EvidPort stages 1 and 4, Research Orchestrator stages 1 to 6. The Pillar 2 biology benchmarks follow the same rule: freeze the protocol, seal predictions, then score.">
+       alt="One closed loop: verify every result before admission. Six stages: 1 Recall, 2 Split, 3 Work, 4 Evidence (the deterministic core), 5 Validate, 6 Record. Rework returns from Validate to Work, and each record feeds the next Recall. BioAI Evidence Validator powers stage 4 (J = 0.933), EvidPort and its workbench stages 1 and 4 (57% less holdback than blanket OCR), Research Orchestrator stages 1 to 6 (J = +0.958).">
 </p>
 
 ## Pillar 2 · Leak-Free Computational Biology Benchmarks
@@ -87,5 +87,5 @@ Each headline is quoted from that repository's README, where the protocol, inter
 </p>
 
 <p align="center">
-  <sub>Figures as of 30 Nov 2026 · <a href="https://github.com/NingyuSUN?tab=repositories">all repositories</a></sub>
+  <sub><a href="https://github.com/NingyuSUN?tab=repositories">All repositories</a></sub>
 </p>

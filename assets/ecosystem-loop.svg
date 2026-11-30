@@ -1,108 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="el-title el-desc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
-  <title id="el-title">The six-stage closed loop and the three engines behind it</title>
-  <desc id="el-desc">Diagram. Six numbered stages in a row: 1 Recall, 2 Split, 3 Work, 4 Evidence (the deterministic core), 5 Validate, 6 Record. A dashed rework loop returns from Evidence and Validate to Work, and a dashed loop returns from Record to Recall. A panel maps three engines to the stages: BioAI Evidence Validator at stage 4, EvidPort with its live workbench at stages 1 and 4, and Research Orchestrator with the P3 benchmark across stages 1 to 6. Pillar 2 biology benchmarks follow the same rule: freeze the protocol, seal predictions, then score.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="el-title el-desc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
+  <title id="el-title">One closed loop: verify every result before admission</title>
+  <desc id="el-desc">Diagram. Six numbered stages in a row: 1 Recall, 2 Split, 3 Work, 4 Evidence (highlighted as the core), 5 Validate, 6 Record. A dashed rework path returns from Validate to Work, and a dashed loop returns from Record to Recall so each record feeds the next task. Below, three engines are mapped to the stages: BioAI Evidence Validator at stage 4, BioCuration-Bench J = 0.933; EvidPort with its workbench at stages 1 and 4, 57 percent less holdback than blanket OCR; Research Orchestrator across stages 1 to 6, J = +0.958.</desc>
   <defs>
-    <clipPath id="el-clip"><rect x="1" y="1" width="1198" height="428" rx="12"/></clipPath>
+    <clipPath id="el-clip"><rect x="1" y="1" width="1198" height="328" rx="12"/></clipPath>
   </defs>
 
   <!-- Frame -->
-  <rect x="1" y="1" width="1198" height="428" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="328" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
 
-  <!-- Header -->
-  <text x="36" y="40" font-size="11" font-weight="700" letter-spacing="1.4" fill="#7A8086">PILLAR 1 / HOW THE STACK FITS TOGETHER</text>
-  <text x="36" y="68" font-size="22" font-weight="700" fill="#03522D">One closed loop: every result is checked before it is accepted.</text>
-  <text x="36" y="92" font-size="14.5" fill="#575757">Six stages, three engines. Deterministic evidence checks sit at the core; accepted work is recorded for the next task.</text>
+  <!-- Title -->
+  <text x="36" y="50" font-size="24" font-weight="700" fill="#03522D">One closed loop: verify every result before admission.</text>
 
   <!-- Stage 4 spotlight: the deterministic core -->
-  <rect x="402" y="178" width="112" height="132" rx="8" fill="#D7FDEA" stroke="#A8F0B8" stroke-width="1"/>
+  <rect x="626" y="109" width="132" height="107" rx="8" fill="#D7FDEA"/>
 
-  <!-- Feedback loops (dashed): rework back to Work, records back to Recall -->
-  <path d="M 580,190 V 164 Q 580,156 572,156 H 344 Q 336,156 336,164 V 190" fill="none" stroke="#29BA74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
-  <line x1="458" y1="190" x2="458" y2="156" stroke="#29BA74" stroke-width="1.5" stroke-dasharray="5,4" stroke-linecap="round"/>
-  <polyline points="332.28,186 336,192 339.72,186" fill="none" stroke="#29BA74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
-  <text x="397" y="145" font-size="12.5" font-weight="600" text-anchor="middle" fill="#197A56">targeted rework</text>
-  <path d="M 702,288 V 322 Q 702,330 694,330 H 100 Q 92,330 92,322 V 290" fill="none" stroke="#29BA74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
-  <polyline points="88.28,294 92,288 95.72,294" fill="none" stroke="#29BA74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
-  <text x="397" y="351" font-size="12.5" font-weight="600" text-anchor="middle" fill="#197A56">accepted decisions and evidence references feed the next task</text>
+  <!-- Feedback (dashed): rework returns to Work; each record feeds the next Recall -->
+  <path d="M 876,113 V 101 Q 876,89 864,89 H 728" fill="none" stroke="#29BA74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
+  <path d="M 656,89 H 520 Q 508,89 508,101 V 113" fill="none" stroke="#29BA74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
+  <polyline points="504.28,109 508,115 511.72,109" fill="none" stroke="#29BA74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
+  <text x="692" y="93.5" font-size="13" font-weight="600" text-anchor="middle" fill="#197A56">rework</text>
+  <path d="M 1086,139 H 1151 Q 1163,139 1163,151 V 222 Q 1163,234 1151,234 H 686" fill="none" stroke="#29BA74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
+  <path d="M 514,234 H 49 Q 37,234 37,222 V 151 Q 37,139 49,139 H 112" fill="none" stroke="#29BA74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
+  <polyline points="108,135.28 114,139 108,142.72" fill="none" stroke="#29BA74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
+  <text x="600" y="238.5" font-size="13" font-weight="600" text-anchor="middle" fill="#197A56">feeds the next task</text>
 
   <!-- Forward flow -->
-  <line x1="114" y1="212" x2="192" y2="212" stroke="#212427" stroke-width="1.5" stroke-linecap="round"/>
-  <polyline points="186,208.28 192,212 186,215.72" fill="none" stroke="#212427" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
-  <line x1="236" y1="212" x2="314" y2="212" stroke="#212427" stroke-width="1.5" stroke-linecap="round"/>
-  <polyline points="308,208.28 314,212 308,215.72" fill="none" stroke="#212427" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
-  <line x1="358" y1="212" x2="436" y2="212" stroke="#212427" stroke-width="1.5" stroke-linecap="round"/>
-  <polyline points="430,208.28 436,212 430,215.72" fill="none" stroke="#212427" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
-  <line x1="480" y1="212" x2="558" y2="212" stroke="#212427" stroke-width="1.5" stroke-linecap="round"/>
-  <polyline points="552,208.28 558,212 552,215.72" fill="none" stroke="#212427" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
-  <line x1="602" y1="212" x2="680" y2="212" stroke="#212427" stroke-width="1.5" stroke-linecap="round"/>
-  <polyline points="674,208.28 680,212 674,215.72" fill="none" stroke="#212427" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
+  <line x1="168" y1="139" x2="296" y2="139" stroke="#212427" stroke-width="1.5" stroke-linecap="round"/>
+  <polyline points="290,135.28 296,139 290,142.72" fill="none" stroke="#212427" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
+  <line x1="352" y1="139" x2="480" y2="139" stroke="#212427" stroke-width="1.5" stroke-linecap="round"/>
+  <polyline points="474,135.28 480,139 474,142.72" fill="none" stroke="#212427" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
+  <line x1="536" y1="139" x2="664" y2="139" stroke="#212427" stroke-width="1.5" stroke-linecap="round"/>
+  <polyline points="658,135.28 664,139 658,142.72" fill="none" stroke="#212427" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
+  <line x1="720" y1="139" x2="848" y2="139" stroke="#212427" stroke-width="1.5" stroke-linecap="round"/>
+  <polyline points="842,135.28 848,139 842,142.72" fill="none" stroke="#212427" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
+  <line x1="904" y1="139" x2="1032" y2="139" stroke="#212427" stroke-width="1.5" stroke-linecap="round"/>
+  <polyline points="1026,135.28 1032,139 1026,142.72" fill="none" stroke="#212427" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
 
   <!-- Numbered stages -->
-  <circle cx="92" cy="212" r="16" fill="#03522D"/>
-  <text x="92" y="217.22" font-size="14.9" font-weight="700" text-anchor="middle" fill="#FFFFFF">1</text>
-  <text x="92" y="256" font-size="15" font-weight="700" text-anchor="middle" fill="#212427">Recall</text>
-  <text x="92" y="275" font-size="13" text-anchor="middle" fill="#575757">project memory</text>
-  <circle cx="214" cy="212" r="16" fill="#03522D"/>
-  <text x="214" y="217.22" font-size="14.9" font-weight="700" text-anchor="middle" fill="#FFFFFF">2</text>
-  <text x="214" y="256" font-size="15" font-weight="700" text-anchor="middle" fill="#212427">Split</text>
-  <text x="214" y="275" font-size="13" text-anchor="middle" fill="#575757">plan and route</text>
-  <circle cx="336" cy="212" r="16" fill="#03522D"/>
-  <text x="336" y="217.22" font-size="14.9" font-weight="700" text-anchor="middle" fill="#FFFFFF">3</text>
-  <text x="336" y="256" font-size="15" font-weight="700" text-anchor="middle" fill="#212427">Work</text>
-  <text x="336" y="275" font-size="13" text-anchor="middle" fill="#575757">parallel work</text>
-  <circle cx="458" cy="212" r="16" fill="#29BA74"/>
-  <text x="458" y="217.22" font-size="14.9" font-weight="700" text-anchor="middle" fill="#0E3E1B">4</text>
-  <text x="458" y="256" font-size="15" font-weight="700" text-anchor="middle" fill="#212427">Evidence</text>
-  <text x="458" y="275" font-size="13" text-anchor="middle" fill="#575757">$0 notary</text>
-  <circle cx="580" cy="212" r="16" fill="#29BA74"/>
-  <text x="580" y="217.22" font-size="14.9" font-weight="700" text-anchor="middle" fill="#0E3E1B">5</text>
-  <text x="580" y="256" font-size="15" font-weight="700" text-anchor="middle" fill="#212427">Validate</text>
-  <text x="580" y="275" font-size="13" text-anchor="middle" fill="#575757">2/3 quorum</text>
-  <circle cx="702" cy="212" r="16" fill="#03522D"/>
-  <text x="702" y="217.22" font-size="14.9" font-weight="700" text-anchor="middle" fill="#FFFFFF">6</text>
-  <text x="702" y="256" font-size="15" font-weight="700" text-anchor="middle" fill="#212427">Record</text>
-  <text x="702" y="275" font-size="13" text-anchor="middle" fill="#575757">decision log</text>
-  <text x="458" y="297" font-size="10.5" font-weight="700" letter-spacing="1.4" text-anchor="middle" fill="#197A56">THE CORE</text>
+  <circle cx="140" cy="139" r="18" fill="#03522D"/>
+  <text x="140" y="144.84" font-size="16.7" font-weight="700" text-anchor="middle" fill="#FFFFFF">1</text>
+  <text x="140" y="183" font-size="16" font-weight="700" text-anchor="middle" fill="#212427">Recall</text>
+  <text x="140" y="202" font-size="14" text-anchor="middle" fill="#575757">project memory</text>
+  <circle cx="324" cy="139" r="18" fill="#03522D"/>
+  <text x="324" y="144.84" font-size="16.7" font-weight="700" text-anchor="middle" fill="#FFFFFF">2</text>
+  <text x="324" y="183" font-size="16" font-weight="700" text-anchor="middle" fill="#212427">Split</text>
+  <text x="324" y="202" font-size="14" text-anchor="middle" fill="#575757">plan + route</text>
+  <circle cx="508" cy="139" r="18" fill="#03522D"/>
+  <text x="508" y="144.84" font-size="16.7" font-weight="700" text-anchor="middle" fill="#FFFFFF">3</text>
+  <text x="508" y="183" font-size="16" font-weight="700" text-anchor="middle" fill="#212427">Work</text>
+  <text x="508" y="202" font-size="14" text-anchor="middle" fill="#575757">parallel authors</text>
+  <circle cx="692" cy="139" r="18" fill="#29BA74"/>
+  <text x="692" y="144.84" font-size="16.7" font-weight="700" text-anchor="middle" fill="#0E3E1B">4</text>
+  <text x="692" y="183" font-size="16" font-weight="700" text-anchor="middle" fill="#212427">Evidence</text>
+  <text x="692" y="202" font-size="14" text-anchor="middle" fill="#575757">$0 notary</text>
+  <circle cx="876" cy="139" r="18" fill="#29BA74"/>
+  <text x="876" y="144.84" font-size="16.7" font-weight="700" text-anchor="middle" fill="#0E3E1B">5</text>
+  <text x="876" y="183" font-size="16" font-weight="700" text-anchor="middle" fill="#212427">Validate</text>
+  <text x="876" y="202" font-size="14" text-anchor="middle" fill="#575757">2/3 quorum</text>
+  <circle cx="1060" cy="139" r="18" fill="#03522D"/>
+  <text x="1060" y="144.84" font-size="16.7" font-weight="700" text-anchor="middle" fill="#FFFFFF">6</text>
+  <text x="1060" y="183" font-size="16" font-weight="700" text-anchor="middle" fill="#212427">Record</text>
+  <text x="1060" y="202" font-size="14" text-anchor="middle" fill="#575757">decision log</text>
 
-  <!-- Legend -->
-  <circle cx="42" cy="378" r="6" fill="#03522D"/>
-  <text x="54" y="382.5" font-size="12.5" fill="#575757">execute</text>
-  <circle cx="128" cy="378" r="6" fill="#29BA74"/>
-  <text x="140" y="382.5" font-size="12.5" fill="#575757">verify</text>
-  <line x1="200" y1="378" x2="226" y2="378" stroke="#212427" stroke-width="1.5" stroke-linecap="round"/>
-  <polyline points="221,374.9 226,378 221,381.1" fill="none" stroke="#212427" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter"/>
-  <text x="236" y="382.5" font-size="12.5" fill="#575757">flow</text>
-  <line x1="288" y1="378" x2="316" y2="378" stroke="#29BA74" stroke-width="1.5" stroke-dasharray="5,4" stroke-linecap="round"/>
-  <text x="326" y="382.5" font-size="12.5" fill="#575757">feedback loop</text>
-  <text x="36" y="402" font-size="11.5" fill="#7A8086">Stage order follows research-orchestrator, docs/ARCHITECTURE.md.</text>
-
-  <!-- Mapping panel: three engines, the stages they power, and the link to Pillar 2 -->
-  <rect x="784" y="112" width="380" height="292" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="804" y="137" font-size="11" font-weight="700" letter-spacing="1.4" fill="#197A56">THREE ENGINES BEHIND THE LOOP</text>
-  <line x1="804" y1="148" x2="1144" y2="148" stroke="#D9D9D9" stroke-width="1"/>
-  <text x="804" y="171" font-size="14.5" font-weight="700" fill="#212427">BioAI Evidence Validator</text>
-  <text x="804" y="189" font-size="13" fill="#575757">Admits, holds or rejects each AI record.</text>
-  <text x="804" y="206" font-size="13" font-weight="600" fill="#197A56">BioCuration-Bench J = 0.933</text>
-  <circle cx="1134" cy="166" r="10" fill="#29BA74"/>
-  <text x="1134" y="170.03" font-size="11.5" font-weight="700" text-anchor="middle" fill="#0E3E1B">4</text>
-  <line x1="804" y1="212" x2="1144" y2="212" stroke="#D9D9D9" stroke-width="1"/>
-  <text x="804" y="235" font-size="14.5" font-weight="700" fill="#212427">EvidPort + Live Workbench</text>
-  <text x="804" y="253" font-size="13" fill="#575757">Ties each quotation to PDF, page and region.</text>
-  <text x="804" y="270" font-size="13" font-weight="600" fill="#197A56">48/48 known or seeded defects held</text>
-  <circle cx="1134" cy="230" r="10" fill="#29BA74"/>
-  <text x="1134" y="234.03" font-size="11.5" font-weight="700" text-anchor="middle" fill="#0E3E1B">4</text>
-  <circle cx="1109" cy="230" r="10" fill="#03522D"/>
-  <text x="1109" y="234.03" font-size="11.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">1</text>
-  <line x1="804" y1="276" x2="1144" y2="276" stroke="#D9D9D9" stroke-width="1"/>
-  <text x="804" y="299" font-size="14.5" font-weight="700" fill="#212427">Research Orchestrator + P3 Bench</text>
-  <text x="804" y="317" font-size="13" fill="#575757">Routes the work and runs the 2/3 quorum.</text>
-  <text x="804" y="334" font-size="13" font-weight="600" fill="#197A56">1,301 evaluations · J = +0.958</text>
-  <rect x="1102" y="284" width="42" height="20" rx="10" fill="#03522D"/>
-  <text x="1123" y="298" font-size="11.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">1–6</text>
-
-  <!-- Panel footer: how the loop carries into Pillar 2 -->
-  <path d="M 784,350 H 1164 V 396 Q 1164,404 1156,404 H 792 Q 784,404 784,396 Z" fill="#D7FDEA"/>
-  <rect x="784" y="112" width="380" height="292" rx="8" fill="none" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="804" y="371" font-size="13" font-weight="700" fill="#03522D">Pillar 2 applies the same rule to biology</text>
-  <text x="804" y="389" font-size="12.5" fill="#575757">Freeze the protocol, seal predictions, then score.</text>
+  <!-- Footer: the three engines and the stages they power -->
+  <line x1="36" y1="262" x2="1164" y2="262" stroke="#03522D" stroke-width="1"/>
+  <text x="36" y="284" font-size="15" font-weight="700" fill="#212427">BioAI Evidence Validator</text>
+  <text x="36" y="302" font-size="13.5" font-weight="600" fill="#197A56">Stage 4 · J = 0.933</text>
+  <line x1="388" y1="272" x2="388" y2="306" stroke="#D9D9D9" stroke-width="1"/>
+  <text x="412" y="284" font-size="15" font-weight="700" fill="#212427">EvidPort + Workbench</text>
+  <text x="412" y="302" font-size="13.5" font-weight="600" fill="#197A56">Stages 1 &amp; 4 · -57% holdback</text>
+  <line x1="764" y1="272" x2="764" y2="306" stroke="#D9D9D9" stroke-width="1"/>
+  <text x="788" y="284" font-size="15" font-weight="700" fill="#212427">Research Orchestrator</text>
+  <text x="788" y="302" font-size="13.5" font-weight="600" fill="#197A56">Stages 1–6 · J = +0.958</text>
 </svg>
