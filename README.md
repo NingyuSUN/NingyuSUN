@@ -5,23 +5,27 @@ benchmarks that test what carries over to new genes, cohorts, compounds, or site
 
 ## Trustworthy AI4Science & Agent Verification Stack
 
-| Project | Focus |
-|---|---|
-| **[bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator)** | Rule-based validation of AI-assisted biological curation. Checks structured evidence records and flags cases for human review. |
-| [evidport](https://github.com/NingyuSUN/evidport) | Pins quotations to source PDFs, exact page regions, and recorded verification checks. |
-| [research-orchestrator](https://github.com/NingyuSUN/research-orchestrator) | Coordinates bounded multi-model research tasks, checks evidence, and records independent review decisions. |
-| [p3-verification-bench](https://github.com/NingyuSUN/p3-verification-bench) | P3 aggregate results on deterministic evidence checks, reviewer scaling, voting rules, and rework. |
+Three repositories form the stack. Each one carries its own benchmark or demo in-tree,
+so the code and the evidence for it are reviewed, tested and versioned together.
+
+| Repository | What it does | Built in |
+|---|---|---|
+| **[bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator)**<br/>★ 151 | Deterministic policy engine for AI-assisted biological curation. It checks each evidence record against pinned sources and admits it, holds it for review, or rejects it. The `BEV027` semantic support check asks whether a verified quotation supports the claim attached to it. A ClinGen-style gene–disease validity profile covers all seven classification tiers. | **BioCuration-Bench**: 90 synthetic cases in 3 tracks (quote provenance, semantic fidelity, curation policy) with a static leaderboard. The full stack scores Youden's J = 0.933.<br/><br/>**ACMG/AMP evidence-grounded clinical variant triage** in `examples/acmg_triage/`: on a 28-case synthetic benchmark, false Pathogenic / Likely Pathogenic calls on the adversarial cases fall from 6/6 to 0/6. Research use only. |
+| **[evidport](https://github.com/NingyuSUN/evidport)** | Traceable paper provenance for AI agents. Every quotation is tied to the original PDF, the exact page region and a recorded check. The sentence-scoped OCR hazard gate, with hybrid hazard-first and position-quoted modes, admits clean sentences automatically and holds those with a detected transcription hazard for an OCR tie-break, a position-based quotation or a person. | **Interactive Provenance Workbench and static demo** in `workbench/`: a page and bounding-box viewer beside an audit card with the transcription decision, the validator's findings and the `BEV027` verdict. The static demo replays recorded evaluations offline. |
+| **[research-orchestrator](https://github.com/NingyuSUN/research-orchestrator)** | Bounded multi-model orchestration for long research tasks. A lead splits the work, each part is routed to a model and effort level, and every result passes deterministic evidence checks and independent review before it is accepted. | **P3 multi-tier verification benchmark** in `benchmarks/p3_multitier/`: 1,301 evaluations across 10 models. Deterministic checks act as a `$0` notary (0/24 false blocks). A light reviewer behind them reaches J = +0.958. A `2/3` majority quorum keeps 24/24 recall with fewer false blocks than unanimity. |
 
 ```mermaid
 flowchart LR
-    A["Research task"] --> B["Research Orchestrator<br/>Route and execute"]
+    A["Research task"] --> B["research-orchestrator<br/>Route and execute"]
     B --> C["Stage 4<br/>Deterministic evidence checks"]
-    P["EvidPort<br/>Pinned passages"] --> C
-    V["BioAI Evidence Validator<br/>Record checks"] --> C
-    C --> D["Stage 5<br/>Model review and decision"]
+    P["evidport<br/>Pinned passages and OCR gate"] --> C
+    V["bioai-evidence-validator<br/>Policy rules and BEV027"] --> C
+    C --> D["Stage 5<br/>Model review and 2/3 quorum"]
     D -->|"Targeted revision"| B
     D --> E["Report and decision record"]
-    F["P3 Verification Benchmark"] -. evaluates .-> C
+    W["Provenance Workbench<br/>evidport · workbench/"] -. inspects .-> P
+    K["BioCuration-Bench and ACMG triage<br/>bioai-evidence-validator"] -. evaluates .-> V
+    F["P3 benchmark<br/>research-orchestrator · benchmarks/p3_multitier/"] -. evaluates .-> C
     F -. evaluates .-> D
 ```
 
