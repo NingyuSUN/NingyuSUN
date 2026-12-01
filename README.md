@@ -61,11 +61,12 @@ pip install bioai-evidence-validator   # the flagship, on PyPI
 
 ## Pillar 2 · Leak-Free Computational Biology Benchmarks
 
-Six benchmarks that hold out the unit that matters, plus one reproducible genome project.
+Seven benchmarks that hold out the unit that matters, plus one reproducible genome project.
 Each headline is quoted from that repository's README, where the protocol, intervals and limits are stated.
 
 | Project | Domain | Headline result |
 |---|---|---|
+| [sencat-snrnaseq](https://github.com/NingyuSUN/sencat-snrnaseq) | <code>Single-cell&nbsp;audit</code> | Across **260,684** mouse lung & kidney nuclei (`GSE302792`), `p53_targets_core` GSEA hits **100/145** contrasts vs **1/179** for `SenCat_ML_all`; random gene sets reproduce label-supervised R refinement calls. |
 | [clinvar-hearingloss-ml](https://github.com/NingyuSUN/clinvar-hearingloss-ml) | <code>Clinical&nbsp;genomics</code> | Holding out whole genes cuts ROC-AUC from 0.996 to 0.930. The locked model then scores **0.987** on 957 prospective ClinVar variants. |
 | [endotarget-evidence](https://github.com/NingyuSUN/endotarget-evidence) | <code>Target&nbsp;discovery</code> | **13/13** replicated naive lesion hits fail the matched host-peritoneum control. `RUNX1` alone passes all four pre-locked gates. |
 | [prmt5-sourcebench](https://github.com/NingyuSUN/prmt5-sourcebench) | <code>Drug&nbsp;discovery</code> | Chiral 2D + 3D pocket physics reaches **AP 0.655** (16/20 top hits) on 98 held-out 2024–25 compounds, against 0.449 prevalence. |
