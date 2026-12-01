@@ -13,9 +13,12 @@
   <a href="https://ningyusun.github.io/evidport/"><img
      src="https://img.shields.io/badge/live%20demo-EvidPort%20Workbench-197A56?style=flat-square"
      alt="Live demo: EvidPort Workbench"></a>
-  <a href="https://ningyusun.github.io/bioai-evidence-validator/leaderboard/"><img
-     src="https://img.shields.io/badge/leaderboard-BioCuration--Bench-03522D?style=flat-square"
-     alt="BioCuration-Bench leaderboard"></a>
+  <a href="https://ningyusun.github.io/bioai-evidence-validator/leaderboard_v2/"><img
+     src="https://img.shields.io/badge/leaderboard-BioCuration--Bench%20v2-03522D?style=flat-square"
+     alt="BioCuration-Bench v2 leaderboard"></a>
+  <a href="https://ningyusun.github.io/target-dossier-bench/"><img
+     src="https://img.shields.io/badge/live%20explorer-TargetDossier--Bench-197A56?style=flat-square"
+     alt="Live explorer: TargetDossier-Bench"></a>
   <a href="https://github.com/NingyuSUN?tab=repositories"><img
      src="https://img.shields.io/github/followers/NingyuSUN?style=flat-square&label=follow&color=197A56"
      alt="Follow Ningyu Sun on GitHub"></a>
@@ -25,8 +28,9 @@
 </p>
 
 <p align="center">
-  <a href="https://ningyusun.github.io/evidport/"><b>Try the live workbench</b></a> ·
-  <a href="https://ningyusun.github.io/bioai-evidence-validator/leaderboard/"><b>See the leaderboard</b></a> ·
+  <a href="https://ningyusun.github.io/target-dossier-bench/"><b>Explore TargetDossier-Bench</b></a> ·
+  <a href="https://ningyusun.github.io/evidport/"><b>Try the EvidPort workbench</b></a> ·
+  <a href="https://ningyusun.github.io/bioai-evidence-validator/leaderboard_v2/"><b>See BioCuration-Bench v2</b></a> ·
   <a href="https://ningyusun.github.io/bioai-evidence-validator/"><b>Read the validator docs</b></a>
 </p>
 
@@ -36,12 +40,13 @@ compounds or sites. Both follow one rule: a claim is traced to its evidence, or 
 
 ## Pillar 1 · Verifiable AI4Science Stack
 
-Three engines. Each ships with its own benchmark or demo, so the code and the evidence for it
+Four flagship systems. Each ships with its own benchmark or live interactive demo, so the code and the evidence for it
 are tested and versioned together.
 
-| Engine | What it does | Measured |
+| System | What it does | Measured |
 |---|---|---|
-| **[bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator)**<br/>`151★`&nbsp;·&nbsp;[PyPI&nbsp;v0.9.0](https://pypi.org/project/bioai-evidence-validator/) | Deterministic policy engine for AI-assisted biological curation. Each record is admitted, held for review or rejected against pinned sources. | **0 of 198** flawed claims admitted, out of 714 that six models extracted from 40 papers.<br/>[BioCuration-Bench](https://ningyusun.github.io/bioai-evidence-validator/leaderboard/): J = 0.933 on 90 sealed synthetic items.<br/>[ACMG/AMP triage](https://github.com/NingyuSUN/bioai-evidence-validator/tree/main/examples/acmg_triage): false P/LP calls 6/6 → 0/6 on synthetic adversarial cases. |
+| **[bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator)**<br/>`151★`&nbsp;·&nbsp;[PyPI&nbsp;v0.9.0](https://pypi.org/project/bioai-evidence-validator/) | Deterministic policy engine for AI-assisted biological curation. Each record is admitted, held for review or rejected against pinned sources. | **0 of 198** flawed claims admitted across 40 papers.<br/>[BioCuration-Bench v2](https://ningyusun.github.io/bioai-evidence-validator/leaderboard_v2/): 300 real-paper items (1,800 blind calls), Peak Hybrid **J = 0.987** (0% leak, `$1.29/1k`) vs naked LLMs `0.500–0.907`.<br/>[ACMG/AMP triage](https://github.com/NingyuSUN/bioai-evidence-validator/tree/main/examples/acmg_triage): **28/28 (100%)** grounded vs `21/28–27/28` naked 3-vendor LLMs; false P/LP `6/6 → 0/6`. |
+| **[target-dossier-bench](https://github.com/NingyuSUN/target-dossier-bench)**<br/>[Live&nbsp;Dossier&nbsp;Explorer](https://ningyusun.github.io/target-dossier-bench/) | Agentic drug target validation dossiers grounded across 6 live bio APIs (OpenTargets, ChEMBL, gnomAD, HPA, UniProt/STRING, Europe PMC) + `EvidPort` & `BEV027`. | **30 clinical targets × 3 vendors = 180 dossiers** (900 audited claims): unverified quotes **70.2% → 0.2%** (`0.0%` admitted), `EvidPort + BEV027` pass **26.9% → 98.9%**, DB metric fidelity **70.4% → 100.0%**, Go/No-Go AUROC **0.998**. |
 | **[evidport](https://github.com/NingyuSUN/evidport)**<br/>[Live&nbsp;Workbench&nbsp;demo](https://ningyusun.github.io/evidport/) | Paper provenance for AI agents. Every quotation is tied to the original PDF, its page region and a recorded check. | Hybrid OCR hazard gate admits **86.2%** of 4,549 sentences without a person, against 72.3% for blanket OCR.<br/>All four gate policies held **48/48** known or seeded defects. |
 | **[research-orchestrator](https://github.com/NingyuSUN/research-orchestrator)**<br/>P3&nbsp;benchmark&nbsp;in-tree | Bounded multi-model orchestration. A lead splits the work, routed models execute, and results pass deterministic checks and independent review. | **1,301 evaluations** across 10 models from 3 vendors.<br/>`$0` deterministic notary: 10/24 defects blocked, 0/24 false blocks.<br/>Light reviewer behind it: **J = +0.958**. On the budget panel a `2/3` quorum cut false blocks from 13 to 5 of 24 at 24/24 recall. |
 
