@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" role="img" aria-labelledby="el-title el-desc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="436" viewBox="0 0 960 436" role="img" aria-labelledby="el-title el-desc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
   <title id="el-title">One closed loop: verify every result before admission</title>
-  <desc id="el-desc">Diagram. Six numbered stages in a row: 1 Recall, 2 Split, 3 Work, 4 Evidence (highlighted as the core), 5 Validate, 6 Record. A dashed rework path returns from Validate to Work, and a dashed loop returns from Record to Recall so each record feeds the next task. Below, three engines are mapped to the stages: BioAI Evidence Validator at stage 4, BioCuration-Bench J = 0.933; EvidPort with its workbench at stages 1 and 4, 57 percent less holdback than blanket OCR; Research Orchestrator across stages 1 to 6, J = +0.958.</desc>
+  <desc id="el-desc">Diagram. Six numbered stages in a row: 1 Recall, 2 Split, 3 Work, 4 Evidence (highlighted as the core), 5 Validate, 6 Record. A dashed rework path returns from Validate to Work, and a dashed loop returns from Record to Recall so each record feeds the next task. Below, four engines are mapped to the stages: BioAI Evidence Validator at stage 4, BioCuration-Bench v2 J = 0.987; TargetDossier-Bench at stages 1, 3 and 4, 180 dossiers, AUROC 0.998; EvidPort with its workbench at stages 1 and 4, 57 percent less holdback than blanket OCR; Research Orchestrator across stages 1 to 6, 1,301 evaluations, J = +0.958.</desc>
 
   <!-- Frame -->
-  <rect x="1" y="1" width="958" height="388" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="958" height="434" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
 
   <!-- Headline -->
   <text x="30" y="54" font-size="27" font-weight="700" fill="#03522D">One closed loop: verify every result before admission.</text>
@@ -57,14 +57,24 @@
   <text x="842" y="194" font-size="16" font-weight="700" text-anchor="middle" fill="#212427">Record</text>
   <text x="842" y="216" font-size="14" text-anchor="middle" fill="#575757">decision log</text>
 
-  <!-- Engines and the stages they power -->
+  <!-- Four Pillar-1 engines and the stages they power (2x2 grid) -->
   <line x1="30" y1="294" x2="930" y2="294" stroke="#03522D" stroke-width="1"/>
-  <text x="30" y="329" font-size="16" font-weight="700" fill="#212427">BioAI Evidence Validator</text>
-  <text x="30" y="355" font-size="14" font-weight="600" fill="#197A56">Stage 4 · J = 0.933</text>
-  <text x="340" y="329" font-size="16" font-weight="700" fill="#212427">EvidPort + Workbench</text>
-  <text x="340" y="355" font-size="14" font-weight="600" fill="#197A56">Stages 1 &amp; 4 · -57% holdback</text>
-  <line x1="320" y1="312" x2="320" y2="361" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="646" y="329" font-size="16" font-weight="700" fill="#212427">Research Orchestrator</text>
-  <text x="646" y="355" font-size="14" font-weight="600" fill="#197A56">Stages 1–6 · J = +0.958</text>
-  <line x1="626" y1="312" x2="626" y2="361" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="30" y="324" font-size="16" font-weight="700" fill="#212427">BioAI Evidence Validator</text>
+  <text x="30" y="347" font-size="14" font-weight="600" fill="#197A56">Stage 4 · BioCuration-Bench v2 J = 0.987</text>
+
+  <line x1="478" y1="306" x2="478" y2="354" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="498" y="324" font-size="16" font-weight="700" fill="#212427">TargetDossier-Bench</text>
+  <text x="498" y="347" font-size="14" font-weight="600" fill="#197A56">Stages 1, 3 &amp; 4 · 180 dossiers · AUROC 0.998</text>
+
+  <line x1="30" y1="364" x2="930" y2="364" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="30" y="393" font-size="16" font-weight="700" fill="#212427">EvidPort + Workbench</text>
+  <text x="30" y="416" font-size="14" font-weight="600" fill="#197A56">Stages 1 &amp; 4 · -57% holdback vs blanket OCR</text>
+
+  <line x1="478" y1="375" x2="478" y2="423" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="498" y="393" font-size="16" font-weight="700" fill="#212427">Research Orchestrator</text>
+  <text x="498" y="416" font-size="14" font-weight="600" fill="#197A56">Stages 1–6 · 1,301 evals · J = +0.958</text>
 </svg>

@@ -1,6 +1,6 @@
 <p align="center">
   <img src="assets/profile-hero.svg" width="100%"
-       alt="Ningyu Sun, AI4Science and Computational Biology. Verifiable AI4Science systems and leak-free biological ML. 151 GitHub stars on the flagship validator; 0% of flawed AI claims admitted; 1,301 controlled evaluations; 7 computational biology projects.">
+       alt="Ningyu Sun, AI4Science and Computational Biology. Verifiable AI4Science systems and leak-free biological ML. 150+ GitHub stars on the flagship validator; 0% of flawed AI claims admitted; 7,001 benchmark evaluations; 8 computational biology projects.">
 </p>
 
 <p align="center">
@@ -34,6 +34,7 @@
   <a href="https://ningyusun.github.io/target-dossier-bench/"><b>TargetDossier Explorer</b></a> ·
   <a href="https://ningyusun.github.io/bioai-evidence-validator/hallucination_atlas/"><b>Hallucination Atlas (100 PMC)</b></a> ·
   <a href="https://ningyusun.github.io/bioai-evidence-validator/leaderboard_v2/"><b>BioCuration-Bench v2</b></a> ·
+  <a href="https://ningyusun.github.io/bioai-evidence-validator/reference_review_demo/"><b>Blind Review Demo</b></a> ·
   <a href="https://ningyusun.github.io/evidport/"><b>EvidPort Workbench</b></a>
 </p>
 
@@ -43,12 +44,12 @@ compounds or sites. Both follow one rule: a claim is traced to its evidence, or 
 
 ## Pillar 1 · Verifiable AI4Science Stack
 
-Four flagship systems. Each ships with its own benchmark or live interactive demo, so the code and the evidence for it
+Four flagship systems spanning **7,001 benchmark evaluations** (`5,700` blind/wild curation, variant & dossier claims + `1,301` multi-model orchestration runs). Each ships with its own benchmark or live interactive demo, so the code and the evidence for it
 are tested and versioned together.
 
 | System | What it does | Measured |
 |---|---|---|
-| **[bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator)**<br/>`151★`&nbsp;·&nbsp;[PyPI&nbsp;v0.9.0](https://pypi.org/project/bioai-evidence-validator/) | Deterministic policy engine for AI-assisted biological curation. Each record is admitted, held for review or rejected against pinned sources. | **0 of 198** flawed claims admitted across 40 papers.<br/>[BioCuration-Bench v2](https://ningyusun.github.io/bioai-evidence-validator/leaderboard_v2/): 300 real-paper items (1,800 blind calls), Peak Hybrid **J = 0.987** (0% leak, `$1.29/1k`) vs naked LLMs `0.500–0.907`.<br/>[Hallucination Atlas](https://ningyusun.github.io/bioai-evidence-validator/hallucination_atlas/): 100 real PMC papers (1,800 wild 3-vendor claims), **9.8%** flagged; `$0` `EvidPort + BEV027` catches 100% of quote defects.<br/>[ACMG-Triage v2](https://github.com/NingyuSUN/bioai-evidence-validator/tree/main/examples/acmg_triage_v2): 200 real ClinVar alleles (1,200 calls), macro-F1 **51.4% → 69.1%**, critical reversals **−84.6%** (`0.0%` at `2/3` consensus), unverified citations **40.9% → 0.0%**. |
+| **[bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator)**<br/>`150+★`&nbsp;·&nbsp;[PyPI&nbsp;v0.9.0](https://pypi.org/project/bioai-evidence-validator/)<br/>[Architecture](https://github.com/NingyuSUN/bioai-evidence-validator#architecture)&nbsp;·&nbsp;[Blind&nbsp;Review&nbsp;Demo](https://ningyusun.github.io/bioai-evidence-validator/reference_review_demo/) | Deterministic [5-layer policy engine](https://github.com/NingyuSUN/bioai-evidence-validator#architecture) and blinded human gold-standard [review kit](https://ningyusun.github.io/bioai-evidence-validator/reference_review_demo/) for AI-assisted biological curation. Each record is admitted, held for review or rejected against pinned sources. | **0 of 198** flawed claims admitted across 40 papers.<br/>[BioCuration-Bench v2](https://ningyusun.github.io/bioai-evidence-validator/leaderboard_v2/): 300 real-paper items (1,800 blind calls), Peak Hybrid **J = 0.987** (0% leak, `$1.29/1k`) vs naked LLMs `0.500–0.907`.<br/>[Hallucination Atlas](https://ningyusun.github.io/bioai-evidence-validator/hallucination_atlas/): 100 real PMC papers (1,800 wild 3-vendor claims), **9.8%** flagged; `$0` `EvidPort + BEV027` catches 100% of quote defects.<br/>[ACMG-Triage v2](https://github.com/NingyuSUN/bioai-evidence-validator/tree/main/examples/acmg_triage_v2): 200 real ClinVar alleles (1,200 calls), macro-F1 **51.4% → 69.1%**, critical reversals **−84.6%** (`0.0%` at `2/3` consensus), unverified citations **40.9% → 0.0%**. |
 | **[target-dossier-bench](https://github.com/NingyuSUN/target-dossier-bench)**<br/>[Live&nbsp;Dossier&nbsp;Explorer](https://ningyusun.github.io/target-dossier-bench/) | Agentic drug target validation dossiers grounded across 6 live bio APIs (OpenTargets, ChEMBL, gnomAD, HPA, UniProt/STRING, Europe PMC) + `EvidPort` & `BEV027`. | **30 clinical targets × 3 vendors = 180 dossiers** (900 audited claims): unverified quotes **70.2% → 0.2%** (`0.0%` admitted), `EvidPort + BEV027` pass **26.9% → 98.9%**, DB metric fidelity **70.4% → 100.0%**, Go/No-Go AUROC **0.998**. |
 | **[evidport](https://github.com/NingyuSUN/evidport)**<br/>[Live&nbsp;Workbench&nbsp;demo](https://ningyusun.github.io/evidport/) | Paper provenance for AI agents. Every quotation is tied to the original PDF, its page region and a recorded check. | Hybrid OCR hazard gate admits **86.2%** of 4,549 sentences without a person, against 72.3% for blanket OCR.<br/>All four gate policies held **48/48** known or seeded defects. |
 | **[research-orchestrator](https://github.com/NingyuSUN/research-orchestrator)**<br/>P3&nbsp;benchmark&nbsp;in-tree | Bounded multi-model orchestration. A lead splits the work, routed models execute, and results pass deterministic checks and independent review. | **1,301 evaluations** across 10 models from 3 vendors.<br/>`$0` deterministic notary: 10/24 defects blocked, 0/24 false blocks.<br/>Light reviewer behind it: **J = +0.958**. On the budget panel a `2/3` quorum cut false blocks from 13 to 5 of 24 at 24/24 recall. |
@@ -59,12 +60,12 @@ pip install bioai-evidence-validator   # the flagship, on PyPI
 
 <p align="center">
   <img src="assets/ecosystem-loop.svg" width="100%"
-       alt="One closed loop: verify every result before admission. Six stages: 1 Recall, 2 Split, 3 Work, 4 Evidence (the deterministic core), 5 Validate, 6 Record. Rework returns from Validate to Work, and each record feeds the next Recall. BioAI Evidence Validator powers stage 4 (J = 0.933), EvidPort and its workbench stages 1 and 4 (57% less holdback than blanket OCR), Research Orchestrator stages 1 to 6 (J = +0.958).">
+       alt="One closed loop: verify every result before admission. Six stages: 1 Recall, 2 Split, 3 Work, 4 Evidence (the deterministic core), 5 Validate, 6 Record. Rework returns from Validate to Work, and each record feeds the next Recall. BioAI Evidence Validator powers stage 4 (BioCuration-Bench v2 J = 0.987), TargetDossier-Bench powers stages 1, 3 and 4 (180 dossiers, Go/No-Go AUROC 0.998), EvidPort and its workbench power stages 1 and 4 (57% less holdback than blanket OCR), and Research Orchestrator powers stages 1 to 6 (1,301 evaluations, J = +0.958).">
 </p>
 
 ## Pillar 2 · Leak-Free Computational Biology Benchmarks
 
-Seven benchmarks that hold out the unit that matters, plus one reproducible genome project.
+Seven benchmarks that hold out the unit that matters, plus one reproducible genome project (**8** projects total).
 Each headline is quoted from that repository's README, where the protocol, intervals and limits are stated.
 
 | Project | Domain | Headline result |
@@ -81,6 +82,12 @@ Each headline is quoted from that repository's README, where the protocol, inter
 - **Hold out what matters.** Splits are by gene, donor, scaffold, cell line or site, never by row.
 - **Freeze, seal, then score.** Where a test is confirmatory, the protocol is committed and predictions are sealed before held-out labels are read.
 - **Publish the nulls.** Six prespecified nulls in `drugperturb`, no scGPT gain in `celltype-transfer`, no imaging gain over confounds in `adhd-mri-fmri`.
+
+## Open-Source Developer Tooling
+
+| Project | Domain | What it ships |
+|---|---|---|
+| [claude-aurora-mod](https://github.com/NingyuSUN/claude-aurora-mod) | <code>Claude&nbsp;Code&nbsp;plugin</code> | Official Function Hooks & `Backdrop` studio for Claude Desktop (`v3.3.0`): targeted composer & multi-task sidebar glow zones, 10 WCAG-AA verified dark/light palettes, conversational `.activate.json` live mod & clickable vector Buddy synthesis, strict whitelist SVG sandbox, and zero-install browser studio. |
 
 ## Core Stack
 

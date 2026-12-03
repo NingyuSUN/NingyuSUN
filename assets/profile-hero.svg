@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="ph-title ph-desc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
   <title id="ph-title">Ningyu Sun: verifiable AI4Science systems and leak-free biological ML</title>
-  <desc id="ph-desc">Profile banner. Left rail: Ningyu Sun, AI4Science and Computational Biology, with three focus areas: verifiable BioAI, clinical genomics and reproducible ML. Right: the headline Verifiable AI4Science systems and leak-free biological ML, above four key figures: 151 GitHub stars on the flagship validator; 0 percent of flawed AI claims admitted; 1,301 controlled evaluations; 7 computational biology projects.</desc>
+  <desc id="ph-desc">Profile banner. Left rail: Ningyu Sun, AI4Science and Computational Biology, with three focus areas: verifiable BioAI, clinical genomics and reproducible ML. Right: the headline Verifiable AI4Science systems and leak-free biological ML, above four key figures: 150+ GitHub stars on the flagship validator; 0 percent of flawed AI claims admitted; 7,001 benchmark evaluations; 8 computational biology projects.</desc>
   <defs>
     <clipPath id="ph-clip"><rect x="1" y="1" width="958" height="318" rx="12"/></clipPath>
   </defs>
@@ -30,17 +30,17 @@
 
   <!-- Profile metrics -->
   <rect x="439" y="151" width="176" height="137" rx="8" fill="#D7FDEA"/>
-  <text x="285" y="210" font-size="42" font-weight="700" fill="#197A56">151</text>
+  <text x="285" y="210" font-size="40" font-weight="700" fill="#197A56">150+</text>
   <text x="285" y="242" font-size="15" font-weight="600" fill="#212427">Flagship</text>
   <text x="285" y="263" font-size="15" font-weight="600" fill="#212427">validator</text>
-  <polygon points="394,181 396.96,188.92 405.41,189.29 398.79,194.56 401.05,202.71 394,198.04 386.95,202.71 389.21,194.56 382.59,189.29 391.04,188.92" fill="#29BA74"/>
+  <polygon points="404,181 406.96,188.92 415.41,189.29 408.79,194.56 411.05,202.71 404,198.04 396.95,202.71 399.21,194.56 392.59,189.29 401.04,188.92" fill="#29BA74"/>
   <text x="455" y="210" font-size="42" font-weight="700" fill="#03522D">0%</text>
   <text x="455" y="242" font-size="15" font-weight="600" fill="#212427">Flawed AI claims</text>
   <text x="455" y="263" font-size="15" font-weight="600" fill="#212427">admitted</text>
-  <text x="640" y="210" font-size="42" font-weight="700" fill="#197A56">1,301</text>
-  <text x="640" y="242" font-size="15" font-weight="600" fill="#212427">Controlled</text>
+  <text x="640" y="210" font-size="42" font-weight="700" fill="#197A56">7,001</text>
+  <text x="640" y="242" font-size="15" font-weight="600" fill="#212427">Benchmark</text>
   <text x="640" y="263" font-size="15" font-weight="600" fill="#212427">evaluations</text>
-  <text x="820" y="210" font-size="42" font-weight="700" fill="#197A56">7</text>
+  <text x="820" y="210" font-size="42" font-weight="700" fill="#197A56">8</text>
   <text x="820" y="242" font-size="15" font-weight="600" fill="#212427">CompBio</text>
   <text x="820" y="263" font-size="15" font-weight="600" fill="#212427">projects</text>
 </svg>
