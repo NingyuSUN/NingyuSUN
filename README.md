@@ -84,7 +84,7 @@ Seven benchmarks that hold out the unit that matters, plus one reproducible geno
 
 | Project | Domain | What it ships |
 |---|---|---|
-| **[claude-aurora-mod](https://github.com/NingyuSUN/claude-aurora-mod)**<br/>`v3.7.0`&nbsp;·&nbsp;[Live&nbsp;CI](https://github.com/NingyuSUN/claude-aurora-mod/actions/workflows/ci.yml) | <code>Claude&nbsp;Code&nbsp;plugin</code> | Official Hooks, `Backdrop` & 30fps `Shader` studio for Claude Desktop (**v3.7.0**): native 1-click Quick Dock, independent `Bg / Chat / Sidebar / Buddy` switches, clickable 30fps GPU Buddies with `10/100/200/500` milestone unlocks, PowerTools sidebar-seam running cards + `$.ui.status`, 10 WCAG-AA palettes, whitelist SVG sandbox & zero-install `preview.html` (**59/59** tests passing). |
+| **[claude-aurora-mod](https://github.com/NingyuSUN/claude-aurora-mod)**<br/>`v3.7.2`&nbsp;·&nbsp;[Live&nbsp;CI](https://github.com/NingyuSUN/claude-aurora-mod/actions/workflows/ci.yml) | <code>Claude&nbsp;Code&nbsp;plugin</code> | Official Hooks, `Backdrop` & 30fps `Shader` studio for Claude Desktop (**v3.7.2**): native 1-click Quick Dock, independent `Bg / Chat / Sidebar / Buddy` switches, frameless viewport-edge aurora lighting + `$.ui.status`, clickable 30fps GPU Buddies with `10/100/200/500` milestone unlocks, 10 WCAG-AA palettes, whitelist SVG sandbox & zero-install `preview.html` (**59/59** tests passing). |
 
 ## Core Stack
 
